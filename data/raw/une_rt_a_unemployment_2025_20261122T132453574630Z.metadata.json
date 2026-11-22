@@ -1,0 +1,80 @@
+{
+  "dataset_id": "une_rt_a",
+  "dataset_title": "Unemployment by sex and age - annual data",
+  "dataset_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_a/default/table?lang=en",
+  "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/une_rt_a?format=JSON&lang=EN&freq=A&sex=T&age=Y15-74&unit=PC_ACT&time=2025&geo=AT&geo=BE&geo=BG&geo=HR&geo=CY&geo=CZ&geo=DK&geo=EE&geo=FI&geo=FR&geo=DE&geo=EL&geo=HU&geo=IE&geo=IT&geo=LV&geo=LT&geo=LU&geo=MT&geo=NL&geo=PL&geo=PT&geo=RO&geo=SK&geo=SI&geo=ES&geo=SE&geo=EU27_2020",
+  "verification_source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/une_rt_a?format=JSON&lang=EN&freq=A&sex=T&age=Y15-74&unit=PC_ACT&time=2025",
+  "downloaded_at_utc": "2026-11-22T13:24:53.574630+00:00",
+  "eurostat_updated": "2026-11-06T23:00:00+0100",
+  "filters": {
+    "format": "JSON",
+    "lang": "EN",
+    "freq": "A",
+    "sex": "T",
+    "age": "Y15-74",
+    "unit": "PC_ACT",
+    "time": "2025"
+  },
+  "requested_country_codes": [
+    "AT",
+    "BE",
+    "BG",
+    "HR",
+    "CY",
+    "CZ",
+    "DK",
+    "EE",
+    "FI",
+    "FR",
+    "DE",
+    "EL",
+    "HU",
+    "IE",
+    "IT",
+    "LV",
+    "LT",
+    "LU",
+    "MT",
+    "NL",
+    "PL",
+    "PT",
+    "RO",
+    "SK",
+    "SI",
+    "ES",
+    "SE",
+    "EU27_2020"
+  ],
+  "unit_label": "Percentage of population in the labour force",
+  "definition": "Unemployed people as a percentage of the labour force aged 15–74, both sexes combined; not a percentage of all residents",
+  "period_note": "Annual 2025 data, not a current monthly unemployment estimate",
+  "missing_note": "Missing rates stay blank; a blank quality flag means no flag was supplied",
+  "files": {
+    "raw": "une_rt_a_unemployment_2025_20261122T132453574630Z.json",
+    "verification": "une_rt_a_unemployment_2025_20261122T132453574630Z.verification.json",
+    "processed": "une_rt_a_unemployment_2025_20261122T132453574630Z.csv"
+  },
+  "sha256": {
+    "une_rt_a_unemployment_2025_20261122T132453574630Z.json": "b4b225e72007e72decc97be10b45b88f7a2167b68587c6c55ed1af3c9addac28",
+    "une_rt_a_unemployment_2025_20261122T132453574630Z.verification.json": "81df7335b9614ece4ab67da3e128f10fce484166c9f2f28187b3bbfc5f8247ef",
+    "une_rt_a_unemployment_2025_20261122T132453574630Z.csv": "8277700fc40c8b9e6e1650b6ac4c466cb7288125ca4d6fd3b7256ddbf804ea2f"
+  },
+  "validation": {
+    "rows": 28,
+    "expected_rows": 28,
+    "missing_country_codes": [],
+    "available_years": [
+      2025
+    ],
+    "missing_rates": [],
+    "duplicate_country_years": 0,
+    "flag_counts": {
+      "d": 2
+    },
+    "flag_labels": {
+      "d": "definition differs (see metadata)"
+    },
+    "official_api_cross_check": "All returned values and flags match the unfiltered-country query",
+    "csv_round_trip": "passed"
+  }
+}
